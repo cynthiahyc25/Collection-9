@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mala Chaos Pot · 麻辣香锅</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: #1a0f0f;
+      font-family: 'Inter', sans-serif;
+      color: #ffe9e0;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      padding-top: 50px;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 520px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.3rem;
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: #ffb3a4;
+      letter-spacing: 1px;
+    }
+
+    .subtitle {
+      font-size: 1rem;
+      opacity: 0.85;
+      margin-bottom: 35px;
+      line-height: 1.5;
+      color: #ffd1c7;
+    }
+
+    /* Red-hot shaking fire border */
+    .pot {
+      width: 200px;
+      height: 120px;
+      background: #7a0e0e;
+      border-radius: 0 0 140px 140px;
+      margin: 40px auto 20px;
+      position: relative;
+      animation: shake 1.4s infinite ease-in-out;
+    }
+
+    .pot::before {
+      content: "";
+      width: 230px;
+      height: 22px;
+      background: #ffdfd9;
+      position: absolute;
+      top: -12px;
+      left: -15px;
+      border-radius: 50%;
+    }
+
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-3px); }
+      40% { transform: translateX(3px); }
+      60% { transform: translateX(-2px); }
+      80% { transform: translateX(2px); }
+    }
+
+    /* rising spiciness sparks */
+    .sparks span {
+      position: absolute;
+      font-size: 1.3rem;
+      color: #ff5533;
+      animation: rise 2s infinite ease-out;
+    }
+
+    @keyframes rise {
+      0% { opacity: 0; transform: translateY(0) scale(1); }
+      30% { opacity: 1; }
+      100% { opacity: 0; transform: translateY(-60px) scale(0.8); }
+    }
+
+    .sparks span:nth-child(1) { left: 47%; animation-delay: 0.2s; }
+    .sparks span:nth-child(2) { left: 54%; animation-delay: 0.8s; }
+    .sparks span:nth-child(3) { left: 50%; animation-delay: 1.4s; }
+
+    h2 {
+      margin-top: 40px;
+      font-size: 1.15rem;
+      color: #ffb5a5;
+      letter-spacing: 0.5px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    li {
+      padding: 7px 0;
+      font-size: 1.05rem;
+      cursor: default;
+      color: #ffd8cf;
+      transition: 0.2s;
+    }
+
+    li:hover {
+      color: #ffb9ab;
+      transform: scale(1.05);
+    }
+
+    li:hover::after {
+      content: " — " attr(data-feel);
+      opacity: 0.7;
+      font-style: italic;
+    }
+
+    iframe {
+      margin-top: 25px;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <h1>麻辣香锅</h1>
+    <p class="subtitle">
+      Life lately feels like a giant mala xiangguo —  
+      so many ingredients thrown in, everything sizzling at once.  
+      Finals, deadlines, random responsibilities,  
+      new tasks popping up before you finish the last one.  
+      It's loud, spicy, intense, overwhelming —  
+      but somehow you keep stirring, keep going.
+    </p>
+
+    <div class="sparks">
+      <span>✦</span>
+      <span>✦</span>
+      <span>✦</span>
+    </div>
+
+    <div class="pot"></div>
+
+    <section>
+      <h2>Ingredients</h2>
+      <ul>
+        <li data-feel="chaotic energy">lotus root</li>
+        <li data-feel="unexpected stress">enoki mushrooms</li>
+        <li data-feel="burnout simmering">tofu skin</li>
+        <li data-feel="you trying your best">bok choy</li>
+        <li data-feel="overwhelming intensity">dried chilies</li>
+        <li data-feel="emotional numbness">Sichuan peppercorns</li>
+        <li data-feel="too many things at once">whatever else fits in the pot</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Playlist Pairing</h2>
+      <!-- song embed -->
+      <iframe 
+        src="https://open.spotify.com/embed/track/6CF2xHOspDZoFM2H7eWZMj?utm_source=generator"
+        width="100%" height="152" frameBorder="0"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+      </iframe>
+    </section>
+
+  </div>
+</body>
+</html>
